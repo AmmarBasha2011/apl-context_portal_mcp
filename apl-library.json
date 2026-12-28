@@ -1,0 +1,20 @@
+{
+  "name": "context_portal_mcp",
+  "package": "context-portal-mcp-fastmcp",
+  "version": "1.0.0",
+  "title": "مكتبة context_portal_mcp للغة APL",
+  "description": "مكتبة context_portal_mcp للغة APL. كلمات عربية للغة APL تلف حزمة context_portal_mcp.",
+  "entry": "context_portal_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "context-portal-mcp-fastmcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "context_portal_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-context_portal_mcp"
+}
