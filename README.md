@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة context_portal_mcp للغة APL
 
 مكتبة context_portal_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `context_portal_mcp`.
